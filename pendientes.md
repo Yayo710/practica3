@@ -3,3 +3,4 @@
 - Aprender Git
 - Crear mi cuenta de GitHub
  TEXT EQUIVOCADO
+- Revisar documentacion de GitHub
